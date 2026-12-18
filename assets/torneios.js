@@ -40,4 +40,21 @@ const TORNEIOS = [
     ],
     podium: ['LeitePaterno', 'Paroxysm', 'Koala488'],
   },
+  
+  {
+    name:        'Mid season showdown',
+    edition:     '1ª Edição',
+    status:      'em-breve',
+    date:        2026-12-19,
+    description: 'MSS Português',
+    details: [
+      { label: 'Formato', value: 'lcq/mss' },
+      // { label: 'Região',  value: 'Portugal' },
+    ],
+    links: [
+      { label: 'Mais info no Discord', url: 'https://discord.gg/C6WZs4Eq3n', icon: 'discord' },
+    ],
+//    podium: ['LeitePaterno', 'Paroxysm', 'Koala488'],
+  },
+  
 ];
