@@ -45,7 +45,7 @@ const TORNEIOS = [
     name:        'Mid season showdown',
     edition:     '1ª Edição',
     status:      'em-breve',
-    date:        2026-12-19,
+    date:        '2026-12-19',
     description: 'MSS Português',
     details: [
       { label: 'Formato', value: 'lcq/mss' },
